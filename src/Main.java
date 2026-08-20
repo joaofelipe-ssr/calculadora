@@ -1,4 +1,4 @@
-//CALCULADORA SIMPLES PARA PRÁTICAR A LÓGICA
+//CALCULADORA SIMPLES PARA PRATICAR A LÓGICA
 import java.util.Scanner;
 
 public class Main {
